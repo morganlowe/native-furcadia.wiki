@@ -1,12 +1,12 @@
 # User Guide
 
-![Furcadia Native Client main window](https://raw.githubusercontent.com/morganlowe/native-furcadia/main/mockups/demo-chat-screenshot-reference-v3.png)
+![Native Furcadia main window](https://raw.githubusercontent.com/morganlowe/native-furcadia/main/mockups/demo-chat-screenshot-reference-v3.png)
 
 ---
 
 ## Dream Window & Exploration
 
-Furcadia Native Client renders dreams natively with support for `Fox5`, `FSHX`, `FSH`, and `FR01` archives and map formats `V01.40` and `V01.50`.
+Native Furcadia renders dreams natively with support for `Fox5`, `FSHX`, `FSH`, and `FR01` archives and map formats `V01.40` and `V01.50`.
 
 - **View Range:** Toggle between **1x default Furcadia view range** or zoomed exploration.
 - **Dream Window Skins:** Choose between `Classic Purple`, `DragonHoard`, `KitterMagic`, and `FerianWylde`, or allow dream-provided skins in Settings.

@@ -1,6 +1,6 @@
 # Importing & Cloud Sync
 
-Importing is completely optional — Furcadia Native Client works standalone on a fresh install and downloads public game assets automatically. If you already have a Windows or Wine installation or want to keep logs and preferences synchronized across multiple computers, the client supports both out of the box.
+Importing is completely optional — Native Furcadia works standalone on a fresh install and downloads public game assets automatically. If you already have a Windows or Wine installation or want to keep logs and preferences synchronized across multiple computers, the client supports both out of the box.
 
 ---
 
@@ -45,10 +45,10 @@ Sync your preferences and logs between computers using any folder-sync tool you 
 
 ### Setup Steps
 
-1. Create or pick a dedicated folder inside your sync client's local folder (for example, `~/Nextcloud/Furcadia Native Sync/`).
-2. In Furcadia Native Client, open **Settings → Logs**, select that folder, and click **Use Folder**.
+1. Create or pick a dedicated folder inside your sync client's local folder (for example, `~/Nextcloud/Native Furcadia Sync/`).
+2. In Native Furcadia, open **Settings → Logs**, select that folder, and click **Use Folder**.
 3. Repeat on each computer using the same synced folder.
-4. When switching machines, let your sync client finish syncing before launching Furcadia Native Client (and restart the client after connecting if needed so it loads the newest shared preferences).
+4. When switching machines, let your sync client finish syncing before launching Native Furcadia (and restart the client after connecting if needed so it loads the newest shared preferences).
 
 ### Synced Folder Layout
 

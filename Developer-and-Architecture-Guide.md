@@ -1,6 +1,6 @@
 # Developer & Architecture Guide
 
-Furcadia Native Client is written in Rust (`edition = 2021`) and organized as a reusable core library (`furcadia_client`) plus two binaries (`furc-gui` and `furc-cli`).
+Native Furcadia is written in Rust (`edition = 2021`) and organized as a reusable core library (`furcadia_client`) plus two binaries (`furc-gui` and `furc-cli`).
 
 ---
 

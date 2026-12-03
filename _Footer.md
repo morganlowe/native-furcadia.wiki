@@ -7,5 +7,5 @@
     ·
     <a href="https://github.com/morganlowe/native-furcadia/blob/main/LICENSE">License (CC BY-NC-SA 4.0)</a>
   </p>
-  <p><em>Furcadia Native Client is an independent community client and is not affiliated with or endorsed by Dragon's Eye Productions, Inc.</em></p>
+  <p><em>Native Furcadia is an independent community client and is not affiliated with or endorsed by Dragon's Eye Productions, Inc.</em></p>
 </div>

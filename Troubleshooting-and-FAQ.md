@@ -42,7 +42,7 @@ xattr -dr com.apple.quarantine "/Applications/Furcadia Native Client.app"
 
 ## Linux system tray icon doesn't appear
 
-On Linux, Furcadia Native Client registers a native Freedesktop/KDE `org.kde.StatusNotifierItem` with a `com.canonical.dbusmenu` menu over your session D-Bus (using `zbus`, with no GTK or `libappindicator` dependency):
+On Linux, Native Furcadia registers a native Freedesktop/KDE `org.kde.StatusNotifierItem` with a `com.canonical.dbusmenu` menu over your session D-Bus (using `zbus`, with no GTK or `libappindicator` dependency):
 
 - **KDE Plasma / Waybar / XFCE:** Supported natively when a StatusNotifier host is active.
 - **GNOME:** GNOME Shell does not display StatusNotifier tray icons out of the box — install and enable the **AppIndicator and KStatusNotifierItem Support** GNOME extension.

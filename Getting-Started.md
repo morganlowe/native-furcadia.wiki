@@ -1,6 +1,6 @@
 # Getting Started
 
-Furcadia Native Client runs standalone out of the box — no Wine and no existing Windows Furcadia install required.
+Native Furcadia runs standalone out of the box — no Wine and no existing Windows Furcadia install required.
 
 ---
 

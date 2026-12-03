@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/morganlowe/native-furcadia/main/native-icon.png" alt="Furcadia Native Client icon" width="84" />
-  <h1>Furcadia Native Client Wiki</h1>
+  <img src="https://raw.githubusercontent.com/morganlowe/native-furcadia/main/native-icon.png" alt="Native Furcadia icon" width="84" />
+  <h1>Native Furcadia Wiki</h1>
   <p><strong>A fast, standalone native desktop client for exploring Furcadia dreams, trading, roleplaying, and keeping up with the people you know — on Linux, Windows, and macOS, with no Wine required.</strong></p>
   <p>
     <img src="https://img.shields.io/github/v/release/morganlowe/native-furcadia?label=Version&style=flat-square" alt="Latest release" />
@@ -12,9 +12,9 @@
 
 ---
 
-![Furcadia Native Client with fictional demo characters, Furcadia-formatted emotes and chat, whisper tabs, Pounce, and Saved Dreams](https://raw.githubusercontent.com/morganlowe/native-furcadia/main/mockups/demo-chat-screenshot-reference-v3.png)
+![Native Furcadia with fictional demo characters, Furcadia-formatted emotes and chat, whisper tabs, Pounce, and Saved Dreams](https://raw.githubusercontent.com/morganlowe/native-furcadia/main/mockups/demo-chat-screenshot-reference-v3.png)
 
-**Furcadia Native Client** is an independent, natively compiled Rust client built with `egui`. It runs standalone out of the box on clean Linux, Windows, and macOS installs — automatically fetching stock modern and legacy game patches, species, dynamic Digo avatars, portraits, and dreams without requiring Wine or a pre-existing Furcadia installation — while still letting you import your existing Windows or Wine Furcadia files whenever you want.
+**Native Furcadia** is an independent, natively compiled Rust client built with `egui`. It runs standalone out of the box on clean Linux, Windows, and macOS installs — automatically fetching stock modern and legacy game patches, species, dynamic Digo avatars, portraits, and dreams without requiring Wine or a pre-existing Furcadia installation — while still letting you import your existing Windows or Wine Furcadia files whenever you want.
 
 ---
 
